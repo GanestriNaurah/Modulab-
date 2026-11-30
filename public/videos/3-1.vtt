@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.247
+A: Halo! Kali ini kita belajar Bit, simbol dan durasi simbol. Membedakan unit informasi dan unit transmisi.
+
+00:00:09.247 --> 00:00:12.153
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:12.153 --> 00:00:27.826
+A: Bit bernilai 0 atau 1. Simbol adalah salah satu keadaan modulasi yang dipilih selama interval simbol. Jika terdapat M=2^k keadaan, satu simbol dapat mewakili k bit.
+
+00:00:27.826 --> 00:00:30.364
+B: Lalu bagaimana cara kerjanya?
+
+00:00:30.364 --> 00:00:47.895
+A: Durasi simbol Ts adalah waktu yang dialokasikan untuk satu simbol. Pada aliran simbol seragam, baud rate adalah kebalikan durasi tersebut. Pengelompokan bit tidak berarti semua bit dikirim sebagai pulsa terpisah.
+
+00:00:47.895 --> 00:00:51.343
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:51.343 --> 00:01:02.892
+A: Untuk Ts=0,5 ms, Rs=2000 baud. QPSK membawa 2 bit per simbol sehingga 4000 bit per detik.
+
+00:01:02.892 --> 00:01:09.388
+B: Jadi, intinya: Baud menghitung simbol, bukan perubahan nilai atau jumlah bit.

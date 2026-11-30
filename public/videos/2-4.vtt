@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.351
+A: Halo! Kali ini kita belajar Konstelasi dan noise. Memahami keputusan simbol berdasarkan jarak.
+
+00:00:08.351 --> 00:00:11.258
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:11.258 --> 00:00:24.733
+A: Noise menggeser sampel I-Q dari titik ideal. Penerima dengan asumsi noise Gaussian isotropik dan simbol sama peluang dapat memilih titik ideal dengan jarak Euclidean terkecil.
+
+00:00:24.733 --> 00:00:27.272
+B: Lalu bagaimana cara kerjanya?
+
+00:00:27.272 --> 00:00:47.175
+A: Batas keputusan berada di tengah titik tetangga pada grid persegi. Jika noise melewati batas, simbol dapat salah. SNR adalah rasio daya sinyal terhadap daya noise; BER mengukur proporsi bit salah, berbeda dari SER yang mengukur simbol salah.
+
+00:00:47.175 --> 00:00:50.622
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:50.622 --> 00:01:06.346
+A: Sampel (2,7;0,8) paling dekat dengan titik (3,1) pada 16-QAM: d²=0,09+0,04=0,13.
+
+00:01:06.346 --> 00:01:12.753
+B: Jadi, intinya: Titik terdekat tidak selalu simbol asli jika noise besar.

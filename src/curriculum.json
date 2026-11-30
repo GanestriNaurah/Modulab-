@@ -1,0 +1,272 @@
+[
+  [
+    {
+      "title": "Pengantar sinyal dan modulasi",
+      "kind": "ask",
+      "goal": "Membedakan informasi digital dan pembawa.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "Bit adalah satuan informasi bernilai 0 atau 1. Sinyal baseband merepresentasikan data sebelum dipindahkan ke frekuensi pembawa. Pembawa sinusoidal memiliki amplitudo A, frekuensi f dan fase φ."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Modulator mengubah parameter pembawa sesuai simbol. Penerima melakukan demodulasi untuk memperkirakan simbol, lalu mengembalikan bit. Pemindahan spektrum membantu penggunaan kanal radio dan antena."
+        }
+      ],
+      "formula": "s(t) = A cos(2πft + φ)",
+      "example": "Pembawa 2 kHz memiliki periode 1/2000 s = 0,5 ms. Dalam 1 ms terdapat dua siklus.",
+      "takeaway": "Informasi tidak sama dengan pembawa; perubahan pembawa mengodekan informasi.",
+      "scenes": [
+        "Bit adalah satuan informasi bernilai 0 atau 1. Sinyal baseband merepresentasikan data sebelum dipindahkan ke frekuensi pembawa. Pembawa sinusoidal memiliki amplitudo A, frekuensi f dan fase φ.",
+        "Modulator mengubah parameter pembawa sesuai simbol. Penerima melakukan demodulasi untuk memperkirakan simbol, lalu mengembalikan bit. Pemindahan spektrum membantu penggunaan kanal radio dan antena.",
+        "Pembawa 2 kHz memiliki periode 1/2000 s = 0,5 ms. Dalam 1 ms terdapat dua siklus."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Amplitude Shift Keying (ASK)",
+      "kind": "ask",
+      "goal": "Memahami pengodean amplitudo dan OOK.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "ASK menggunakan amplitudo diskret untuk membedakan simbol. Pada On-Off Keying (OOK), bit 0 mematikan pembawa dan bit 1 menggunakan amplitudo A. Frekuensi dan fase idealnya tetap."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Penerima dapat mengukur energi atau amplitudo selama interval simbol. Gangguan amplitudo dan fading dapat menyulitkan keputusan. OOK sederhana dan digunakan antara lain pada komunikasi optik intensitas. ASK tidak selalu berarti amplitudo nol untuk bit 0."
+        }
+      ],
+      "formula": "s_b(t) = A_b cos(2πft)",
+      "example": "Jika A₀=0 dan A₁=2 V, urutan 101 menghasilkan amplitudo 2, 0, 2 V. Frekuensi pembawa tetap sama.",
+      "takeaway": "Bandingkan tinggi gelombang, bukan jumlah siklus.",
+      "scenes": [
+        "ASK menggunakan amplitudo diskret untuk membedakan simbol. Pada On-Off Keying (OOK), bit 0 mematikan pembawa dan bit 1 menggunakan amplitudo A. Frekuensi dan fase idealnya tetap.",
+        "Penerima dapat mengukur energi atau amplitudo selama interval simbol. Gangguan amplitudo dan fading dapat menyulitkan keputusan. OOK sederhana dan digunakan antara lain pada komunikasi optik intensitas. ASK tidak selalu berarti amplitudo nol untuk bit 0.",
+        "Jika A₀=0 dan A₁=2 V, urutan 101 menghasilkan amplitudo 2, 0, 2 V. Frekuensi pembawa tetap sama."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Frequency Shift Keying (FSK)",
+      "kind": "fsk",
+      "goal": "Mengidentifikasi simbol melalui frekuensi.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "BFSK menggunakan dua frekuensi berbeda untuk bit 0 dan 1. Amplitudo ideal tetap. Frekuensi yang lebih tinggi menghasilkan lebih banyak siklus pada interval waktu yang sama."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Penerima membandingkan energi pada kedua frekuensi atau menggunakan detektor frekuensi. Jarak frekuensi, durasi simbol dan bentuk pulsa memengaruhi bandwidth dan kemampuan deteksi. FSK dapat digunakan pada telemetri."
+        }
+      ],
+      "formula": "s_b(t) = A cos(2πf_b t + φ)",
+      "example": "Jika f₀=1 kHz, f₁=2 kHz dan durasi simbol 2 ms, bit 0 memiliki 2 siklus dan bit 1 memiliki 4 siklus.",
+      "takeaway": "FSK mengubah kerapatan gelombang, bukan tinggi idealnya.",
+      "scenes": [
+        "BFSK menggunakan dua frekuensi berbeda untuk bit 0 dan 1. Amplitudo ideal tetap. Frekuensi yang lebih tinggi menghasilkan lebih banyak siklus pada interval waktu yang sama.",
+        "Penerima membandingkan energi pada kedua frekuensi atau menggunakan detektor frekuensi. Jarak frekuensi, durasi simbol dan bentuk pulsa memengaruhi bandwidth dan kemampuan deteksi. FSK dapat digunakan pada telemetri.",
+        "Jika f₀=1 kHz, f₁=2 kHz dan durasi simbol 2 ms, bit 0 memiliki 2 siklus dan bit 1 memiliki 4 siklus."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Phase Shift Keying (BPSK)",
+      "kind": "psk",
+      "goal": "Mengenali perbedaan fase 180 derajat.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "BPSK menggunakan dua fase yang terpisah π radian. Pada konvensi modul ini, bit 1 memiliki fase 0° dan bit 0 memiliki fase 180°. Amplitudo dan frekuensi ideal tetap."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Deteksi koheren membandingkan sinyal dengan referensi fase pembawa. Kesalahan referensi fase dapat menyebabkan kesalahan simbol. BPSK memiliki dua titik antipodal dan membawa satu bit per simbol."
+        }
+      ],
+      "formula": "s_b(t) = A cos(2πft + φ_b)",
+      "example": "Jika pembawa bernilai +2 V pada t=0 untuk bit 1, bit 0 bernilai −2 V pada saat yang sama. Keduanya memiliki amplitudo 2 V.",
+      "takeaway": "Fase mengubah posisi siklus terhadap referensi waktu.",
+      "scenes": [
+        "BPSK menggunakan dua fase yang terpisah π radian. Pada konvensi modul ini, bit 1 memiliki fase 0° dan bit 0 memiliki fase 180°. Amplitudo dan frekuensi ideal tetap.",
+        "Deteksi koheren membandingkan sinyal dengan referensi fase pembawa. Kesalahan referensi fase dapat menyebabkan kesalahan simbol. BPSK memiliki dua titik antipodal dan membawa satu bit per simbol.",
+        "Jika pembawa bernilai +2 V pada t=0 untuk bit 1, bit 0 bernilai −2 V pada saat yang sama. Keduanya memiliki amplitudo 2 V."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    }
+  ],
+  [
+    {
+      "title": "Komponen I dan Q",
+      "kind": "iq",
+      "goal": "Menghitung amplitudo dan fase dari koordinat.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "I adalah koefisien pembawa cosinus dan Q koefisien pembawa kuadratur. Keduanya ortogonal. Dengan konvensi s(t)=I cos(ωt)−Q sin(ωt), simbol dapat ditulis sebagai bilangan kompleks I+jQ."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Diagram I-Q menggunakan sumbu horizontal I dan vertikal Q. Jarak dari pusat menyatakan amplitudo dan sudut dari sumbu I positif menyatakan fase. Gunakan atan2 agar kuadran tidak salah."
+        }
+      ],
+      "formula": "A=√(I²+Q²); φ=atan2(Q,I)",
+      "example": "I=−1 dan Q=1 menghasilkan A=√2 dan fase 135°. Sebaliknya I=A cos φ dan Q=A sin φ.",
+      "takeaway": "Tanda I dan Q menentukan kuadran.",
+      "scenes": [
+        "I adalah koefisien pembawa cosinus dan Q koefisien pembawa kuadratur. Keduanya ortogonal. Dengan konvensi s(t)=I cos(ωt)−Q sin(ωt), simbol dapat ditulis sebagai bilangan kompleks I+jQ.",
+        "Diagram I-Q menggunakan sumbu horizontal I dan vertikal Q. Jarak dari pusat menyatakan amplitudo dan sudut dari sumbu I positif menyatakan fase. Gunakan atan2 agar kuadran tidak salah.",
+        "I=−1 dan Q=1 menghasilkan A=√2 dan fase 135°. Sebaliknya I=A cos φ dan Q=A sin φ."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Quadrature Phase Shift Keying",
+      "kind": "qpsk",
+      "goal": "Memahami empat fase dan pasangan bit.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "QPSK memiliki empat simbol dengan fase berbeda 90°. Pada diagram tanpa normalisasi, koordinatnya (±1,±1) dan amplitudo semua simbol √2. Setiap simbol membawa dua bit."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Pemetaan Gray dapat menggunakan 00,01,11,10 berurutan mengelilingi diagram mulai dari kuadran I. Titik bertetangga berbeda satu bit. Pemetaan harus disepakati pengirim dan penerima."
+        }
+      ],
+      "formula": "k=log₂(4)=2; A=√2",
+      "example": "Urutan 00011110 dibagi menjadi 00,01,11,10 sehingga membutuhkan empat simbol. Titik 01 berada pada I=−1,Q=1 dengan konvensi di atas.",
+      "takeaway": "QPSK meningkatkan bit per simbol tanpa menambah jumlah simbol per detik.",
+      "scenes": [
+        "QPSK memiliki empat simbol dengan fase berbeda 90°. Pada diagram tanpa normalisasi, koordinatnya (±1,±1) dan amplitudo semua simbol √2. Setiap simbol membawa dua bit.",
+        "Pemetaan Gray dapat menggunakan 00,01,11,10 berurutan mengelilingi diagram mulai dari kuadran I. Titik bertetangga berbeda satu bit. Pemetaan harus disepakati pengirim dan penerima.",
+        "Urutan 00011110 dibagi menjadi 00,01,11,10 sehingga membutuhkan empat simbol. Titik 01 berada pada I=−1,Q=1 dengan konvensi di atas."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Quadrature Amplitude Modulation",
+      "kind": "qam",
+      "goal": "Menganalisis 16-QAM dan variasi amplitudo.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "QAM menggabungkan dua komponen ortogonal. Pada 16-QAM persegi, masing-masing komponen memiliki empat level −3,−1,1,3 sehingga terdapat 16 kombinasi. Amplitudo dan fase dapat berbeda antar simbol."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Setiap sumbu dapat diberi kode Gray dua bit. Normalisasi energi rata-rata diperlukan ketika membandingkan performa dengan skema lain. Pada daya rata-rata sama, orde lebih tinggi umumnya memiliki jarak titik lebih kecil dan membutuhkan kualitas kanal lebih baik."
+        }
+      ],
+      "formula": "k=log₂(16)=4; I=A cos φ; Q=A sin φ",
+      "example": "I=1,Q=3 menghasilkan A=√10 dan fase sekitar 71,57°. Empat bit dapat dibawa dalam satu simbol.",
+      "takeaway": "QAM menambah kapasitas per simbol dengan memperbanyak titik.",
+      "scenes": [
+        "QAM menggabungkan dua komponen ortogonal. Pada 16-QAM persegi, masing-masing komponen memiliki empat level −3,−1,1,3 sehingga terdapat 16 kombinasi. Amplitudo dan fase dapat berbeda antar simbol.",
+        "Setiap sumbu dapat diberi kode Gray dua bit. Normalisasi energi rata-rata diperlukan ketika membandingkan performa dengan skema lain. Pada daya rata-rata sama, orde lebih tinggi umumnya memiliki jarak titik lebih kecil dan membutuhkan kualitas kanal lebih baik.",
+        "I=1,Q=3 menghasilkan A=√10 dan fase sekitar 71,57°. Empat bit dapat dibawa dalam satu simbol."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Konstelasi dan noise",
+      "kind": "noise",
+      "goal": "Memahami keputusan simbol berdasarkan jarak.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "Noise menggeser sampel I-Q dari titik ideal. Penerima dengan asumsi noise Gaussian isotropik dan simbol sama peluang dapat memilih titik ideal dengan jarak Euclidean terkecil."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Batas keputusan berada di tengah titik tetangga pada grid persegi. Jika noise melewati batas, simbol dapat salah. SNR adalah rasio daya sinyal terhadap daya noise; BER mengukur proporsi bit salah, berbeda dari SER yang mengukur simbol salah."
+        }
+      ],
+      "formula": "d²=(I_r−I_s)²+(Q_r−Q_s)²",
+      "example": "Sampel (2,7;0,8) paling dekat dengan titik (3,1) pada 16-QAM: d²=0,09+0,04=0,13.",
+      "takeaway": "Titik terdekat tidak selalu simbol asli jika noise besar.",
+      "scenes": [
+        "Noise menggeser sampel I-Q dari titik ideal. Penerima dengan asumsi noise Gaussian isotropik dan simbol sama peluang dapat memilih titik ideal dengan jarak Euclidean terkecil.",
+        "Batas keputusan berada di tengah titik tetangga pada grid persegi. Jika noise melewati batas, simbol dapat salah. SNR adalah rasio daya sinyal terhadap daya noise; BER mengukur proporsi bit salah, berbeda dari SER yang mengukur simbol salah.",
+        "Sampel (2,7;0,8) paling dekat dengan titik (3,1) pada 16-QAM: d²=0,09+0,04=0,13."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    }
+  ],
+  [
+    {
+      "title": "Bit, simbol dan durasi simbol",
+      "kind": "rate",
+      "goal": "Membedakan unit informasi dan unit transmisi.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "Bit bernilai 0 atau 1. Simbol adalah salah satu keadaan modulasi yang dipilih selama interval simbol. Jika terdapat M=2^k keadaan, satu simbol dapat mewakili k bit."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Durasi simbol Ts adalah waktu yang dialokasikan untuk satu simbol. Pada aliran simbol seragam, baud rate adalah kebalikan durasi tersebut. Pengelompokan bit tidak berarti semua bit dikirim sebagai pulsa terpisah."
+        }
+      ],
+      "formula": "k=log₂(M); Rs=1/Ts",
+      "example": "Untuk Ts=0,5 ms, Rs=2000 baud. QPSK membawa 2 bit per simbol sehingga 4000 bit per detik.",
+      "takeaway": "Baud menghitung simbol, bukan perubahan nilai atau jumlah bit.",
+      "scenes": [
+        "Bit bernilai 0 atau 1. Simbol adalah salah satu keadaan modulasi yang dipilih selama interval simbol. Jika terdapat M=2^k keadaan, satu simbol dapat mewakili k bit.",
+        "Durasi simbol Ts adalah waktu yang dialokasikan untuk satu simbol. Pada aliran simbol seragam, baud rate adalah kebalikan durasi tersebut. Pengelompokan bit tidak berarti semua bit dikirim sebagai pulsa terpisah.",
+        "Untuk Ts=0,5 ms, Rs=2000 baud. QPSK membawa 2 bit per simbol sehingga 4000 bit per detik."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Hubungan bit rate dan baud rate",
+      "kind": "rate",
+      "goal": "Menghitung laju bit bruto dari orde modulasi.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "Bit rate bruto Rb menghitung bit yang dipetakan ke simbol per detik. Baud rate Rs menghitung simbol per detik. Untuk pemetaan tetap dengan M pangkat dua, hubungan keduanya adalah perkalian Rs dengan log₂ M."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Jika baud tetap, menaikkan orde meningkatkan bit rate bruto. Jika target bit rate tetap, orde lebih tinggi memungkinkan baud lebih rendah. Laju data pengguna dapat lebih rendah akibat coding, pilot, header dan retransmisi."
+        }
+      ],
+      "formula": "Rb=Rs log₂(M); Rs=Rb/log₂(M)",
+      "example": "Target 12000 bps menggunakan 16-QAM memerlukan 3000 baud. Dengan QPSK diperlukan 6000 baud.",
+      "takeaway": "Jangan menyamakan bit rate bruto dengan throughput pengguna.",
+      "scenes": [
+        "Bit rate bruto Rb menghitung bit yang dipetakan ke simbol per detik. Baud rate Rs menghitung simbol per detik. Untuk pemetaan tetap dengan M pangkat dua, hubungan keduanya adalah perkalian Rs dengan log₂ M.",
+        "Jika baud tetap, menaikkan orde meningkatkan bit rate bruto. Jika target bit rate tetap, orde lebih tinggi memungkinkan baud lebih rendah. Laju data pengguna dapat lebih rendah akibat coding, pilot, header dan retransmisi.",
+        "Target 12000 bps menggunakan 16-QAM memerlukan 3000 baud. Dengan QPSK diperlukan 6000 baud."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    },
+    {
+      "title": "Kapasitas kanal dan pemilihan modulasi",
+      "kind": "rate",
+      "goal": "Memilih modulasi sesuai batas kanal dan kualitas sinyal.",
+      "sections": [
+        {
+          "heading": "Konsep dasar",
+          "text": "Batas baud dapat berasal dari bandwidth dan bentuk pulsa. Untuk pulsa raised cosine, bandwidth RF ideal sinyal passband sekitar Rs(1+α), dengan α faktor roll-off. Ini berbeda dari batas kapasitas Shannon."
+        },
+        {
+          "heading": "Cara kerja dan implikasi",
+          "text": "Orde tinggi membawa lebih banyak bit tetapi membutuhkan pemisahan simbol yang memadai terhadap noise. Pemilihan modulasi mempertimbangkan target laju, bandwidth, daya, SNR dan tingkat kesalahan. Tidak selalu modulasi tertinggi adalah pilihan terbaik."
+        }
+      ],
+      "formula": "Rb=Rs log₂(M); C=B log₂(1+SNR_linear)",
+      "example": "Jika batas 2000 baud dan target 8000 bps, diperlukan minimal 4 bit per simbol, yaitu 16-QAM, jika kualitas kanal mendukung.",
+      "takeaway": "Pilih orde yang memenuhi target dan tetap sesuai kualitas kanal.",
+      "scenes": [
+        "Batas baud dapat berasal dari bandwidth dan bentuk pulsa. Untuk pulsa raised cosine, bandwidth RF ideal sinyal passband sekitar Rs(1+α), dengan α faktor roll-off. Ini berbeda dari batas kapasitas Shannon.",
+        "Orde tinggi membawa lebih banyak bit tetapi membutuhkan pemisahan simbol yang memadai terhadap noise. Pemilihan modulasi mempertimbangkan target laju, bandwidth, daya, SNR dan tingkat kesalahan. Tidak selalu modulasi tertinggi adalah pilihan terbaik.",
+        "Jika batas 2000 baud dan target 8000 bps, diperlukan minimal 4 bit per simbol, yaitu 16-QAM, jika kualitas kanal mendukung."
+      ],
+      "activity": "Ubah parameter pada ilustrasi, bandingkan hasilnya, lalu jelaskan hubungan dengan rumus di atas."
+    }
+  ]
+]

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.384
+A: Halo! Kali ini kita belajar Kapasitas kanal dan pemilihan modulasi. Memilih modulasi sesuai batas kanal dan kualitas sinyal.
+
+00:00:10.384 --> 00:00:13.290
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:13.290 --> 00:00:31.763
+A: Batas baud dapat berasal dari bandwidth dan bentuk pulsa. Untuk pulsa raised cosine, bandwidth RF ideal sinyal passband sekitar Rs(1+α), dengan α faktor roll-off. Ini berbeda dari batas kapasitas Shannon.
+
+00:00:31.763 --> 00:00:34.302
+B: Lalu bagaimana cara kerjanya?
+
+00:00:34.302 --> 00:00:54.050
+A: Orde tinggi membawa lebih banyak bit tetapi membutuhkan pemisahan simbol yang memadai terhadap noise. Pemilihan modulasi mempertimbangkan target laju, bandwidth, daya, SNR dan tingkat kesalahan. Tidak selalu modulasi tertinggi adalah pilihan terbaik.
+
+00:00:54.050 --> 00:00:57.497
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:57.497 --> 00:01:09.509
+A: Jika batas 2000 baud dan target 8000 bps, diperlukan minimal 4 bit per simbol, yaitu 16-QAM, jika kualitas kanal mendukung.
+
+00:01:09.509 --> 00:01:16.004
+B: Jadi, intinya: Pilih orde yang memenuhi target dan tetap sesuai kualitas kanal.

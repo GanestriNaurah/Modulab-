@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.508
+A: Halo! Kali ini kita belajar Phase Shift Keying (BPSK). Mengenali perbedaan fase 180 derajat.
+
+00:00:09.508 --> 00:00:12.414
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:12.414 --> 00:00:28.760
+A: BPSK menggunakan dua fase yang terpisah π radian. Pada konvensi modul ini, bit 1 memiliki fase 0° dan bit 0 memiliki fase 180°. Amplitudo dan frekuensi ideal tetap.
+
+00:00:28.760 --> 00:00:31.299
+B: Lalu bagaimana cara kerjanya?
+
+00:00:31.299 --> 00:00:47.156
+A: Deteksi koheren membandingkan sinyal dengan referensi fase pembawa. Kesalahan referensi fase dapat menyebabkan kesalahan simbol. BPSK memiliki dua titik antipodal dan membawa satu bit per simbol.
+
+00:00:47.156 --> 00:00:50.603
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:50.603 --> 00:01:03.218
+A: Jika pembawa bernilai +2 V pada t=0 untuk bit 1, bit 0 bernilai −2 V pada saat yang sama. Keduanya memiliki amplitudo 2 V.
+
+00:01:03.218 --> 00:01:09.282
+B: Jadi, intinya: Fase mengubah posisi siklus terhadap referensi waktu.

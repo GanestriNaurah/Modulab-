@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.321
+A: Halo! Kali ini kita belajar Quadrature Phase Shift Keying. Memahami empat fase dan pasangan bit.
+
+00:00:08.321 --> 00:00:11.228
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:11.228 --> 00:00:28.569
+A: QPSK memiliki empat simbol dengan fase berbeda 90°. Pada diagram tanpa normalisasi, koordinatnya (±1,±1) dan amplitudo semua simbol √2. Setiap simbol membawa dua bit.
+
+00:00:28.569 --> 00:00:31.108
+B: Lalu bagaimana cara kerjanya?
+
+00:00:31.108 --> 00:00:47.290
+A: Pemetaan Gray dapat menggunakan 00,01,11,10 berurutan mengelilingi diagram mulai dari kuadran I. Titik bertetangga berbeda satu bit. Pemetaan harus disepakati pengirim dan penerima.
+
+00:00:47.290 --> 00:00:50.737
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:50.737 --> 00:01:08.108
+A: Urutan 00011110 dibagi menjadi 00,01,11,10 sehingga membutuhkan empat simbol. Titik 01 berada pada I=−1,Q=1 dengan konvensi di atas.
+
+00:01:08.108 --> 00:01:15.632
+B: Jadi, intinya: QPSK meningkatkan bit per simbol tanpa menambah jumlah simbol per detik.

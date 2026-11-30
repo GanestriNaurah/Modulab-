@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.877
+A: Halo! Kali ini kita belajar Hubungan bit rate dan baud rate. Menghitung laju bit bruto dari orde modulasi.
+
+00:00:08.877 --> 00:00:11.784
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:11.784 --> 00:00:28.373
+A: Bit rate bruto Rb menghitung bit yang dipetakan ke simbol per detik. Baud rate Rs menghitung simbol per detik. Untuk pemetaan tetap dengan M pangkat dua, hubungan keduanya adalah perkalian Rs dengan log₂ M.
+
+00:00:28.373 --> 00:00:30.911
+B: Lalu bagaimana cara kerjanya?
+
+00:00:30.911 --> 00:00:48.755
+A: Jika baud tetap, menaikkan orde meningkatkan bit rate bruto. Jika target bit rate tetap, orde lebih tinggi memungkinkan baud lebih rendah. Laju data pengguna dapat lebih rendah akibat coding, pilot, header dan retransmisi.
+
+00:00:48.755 --> 00:00:52.202
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:52.202 --> 00:01:01.982
+A: Target 12000 bps menggunakan 16-QAM memerlukan 3000 baud. Dengan QPSK diperlukan 6000 baud.
+
+00:01:01.982 --> 00:01:08.168
+B: Jadi, intinya: Jangan menyamakan bit rate bruto dengan throughput pengguna.

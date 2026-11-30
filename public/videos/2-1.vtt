@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.869
+A: Halo! Kali ini kita belajar Komponen I dan Q. Menghitung amplitudo dan fase dari koordinat.
+
+00:00:07.869 --> 00:00:10.776
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:10.776 --> 00:00:29.092
+A: I adalah koefisien pembawa cosinus dan Q koefisien pembawa kuadratur. Keduanya ortogonal. Dengan konvensi s(t)=I cos(ωt)−Q sin(ωt), simbol dapat ditulis sebagai bilangan kompleks I+jQ.
+
+00:00:29.092 --> 00:00:31.631
+B: Lalu bagaimana cara kerjanya?
+
+00:00:31.631 --> 00:00:46.678
+A: Diagram I-Q menggunakan sumbu horizontal I dan vertikal Q. Jarak dari pusat menyatakan amplitudo dan sudut dari sumbu I positif menyatakan fase. Gunakan atan2 agar kuadran tidak salah.
+
+00:00:46.678 --> 00:00:50.126
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:50.126 --> 00:01:04.002
+A: I=−1 dan Q=1 menghasilkan A=√2 dan fase 135°. Sebaliknya I=A cos φ dan Q=A sin φ.
+
+00:01:04.002 --> 00:01:08.546
+B: Jadi, intinya: Tanda I dan Q menentukan kuadran.

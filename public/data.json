@@ -1,0 +1,132 @@
+{
+  "lessons": [
+    {
+      "title": "ASK, FSK, BPSK",
+      "text": "Modulasi digital memetakan bit ke sinyal pembawa. ASK mengubah amplitudo, FSK mengubah frekuensi, BPSK mengubah fase 180°. Pada OOK, bit 0 tidak memiliki pembawa. Pada FSK, dua frekuensi mewakili dua bit. BPSK menggunakan dua fase berlawanan.",
+      "formula": "s(t) = A cos(2πft + φ)",
+      "example": "Untuk bit 101 pada OOK, amplitudo berturut-turut A, 0, A."
+    },
+    {
+      "title": "QPSK, QAM dan konstelasi",
+      "text": "QPSK memetakan dua bit ke empat fase. QAM menggunakan komponen ortogonal I dan Q. Jarak dari pusat menunjukkan amplitudo; sudut menunjukkan fase. 16-QAM membawa empat bit per simbol. Noise dapat menggeser titik terima dan menyebabkan kesalahan keputusan.",
+      "formula": "s(t) = I cos(ωt) − Q sin(ωt)",
+      "example": "I=1, Q=1 menghasilkan amplitudo √2 dan fase 45°."
+    },
+    {
+      "title": "Bit rate dan baud rate",
+      "text": "Bit rate mengukur bit per detik, baud rate mengukur simbol per detik. Untuk pemetaan tetap M-ary dengan M pangkat dua, n=log₂(M). Rumus ini menghitung laju bit bruto tanpa overhead.",
+      "formula": "Rb = Rs × log₂(M)",
+      "example": "16-QAM pada 1200 baud menghasilkan 4800 bps."
+    }
+  ],
+  "missions": [
+    [
+      "Bulan",
+      4000,
+      1000
+    ],
+    [
+      "Mars",
+      6000,
+      3000
+    ],
+    [
+      "Jupiter",
+      12000,
+      2000
+    ],
+    [
+      "Saturnus",
+      16000,
+      4000
+    ],
+    [
+      "Neptunus",
+      24000,
+      4000
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "FSK mengubah apa?",
+      "options": [
+        "Amplitudo",
+        "Frekuensi",
+        "Fase"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "QPSK membawa berapa bit per simbol?",
+      "options": [
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "16-QAM pada 1000 baud menghasilkan?",
+      "options": [
+        "1000 bps",
+        "4000 bps",
+        "16000 bps"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "BPSK membedakan bit melalui?",
+      "options": [
+        "Fase",
+        "Frekuensi",
+        "Durasi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "I=-1, Q=1 berada di kuadran?",
+      "options": [
+        "I",
+        "II",
+        "IV"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Amplitudo I=3, Q=1?",
+      "options": [
+        "4",
+        "√10",
+        "2"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "64-QAM membawa berapa bit/simbol?",
+      "options": [
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "12 bit dikirim dalam 3 simbol selama 2 detik. Baud rata-rata?",
+      "options": [
+        "6",
+        "1,5",
+        "4"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada baud tetap, mengganti QPSK ke 16-QAM membuat bit rate?",
+      "options": [
+        "Tetap",
+        "Dua kali",
+        "Empat kali"
+      ],
+      "answer": 1
+    }
+  ]
+}

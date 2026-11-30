@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.471
+A: Halo! Kali ini kita belajar Amplitude Shift Keying (ASK). Memahami pengodean amplitudo dan OOK.
+
+00:00:08.471 --> 00:00:11.377
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:11.377 --> 00:00:26.120
+A: ASK menggunakan amplitudo diskret untuk membedakan simbol. Pada On-Off Keying (OOK), bit 0 mematikan pembawa dan bit 1 menggunakan amplitudo A. Frekuensi dan fase idealnya tetap.
+
+00:00:26.120 --> 00:00:28.658
+B: Lalu bagaimana cara kerjanya?
+
+00:00:28.658 --> 00:00:48.856
+A: Penerima dapat mengukur energi atau amplitudo selama interval simbol. Gangguan amplitudo dan fading dapat menyulitkan keputusan. OOK sederhana dan digunakan antara lain pada komunikasi optik intensitas. ASK tidak selalu berarti amplitudo nol untuk bit 0.
+
+00:00:48.856 --> 00:00:52.303
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:52.303 --> 00:01:04.059
+A: Jika A₀=0 dan A₁=2 V, urutan 101 menghasilkan amplitudo 2, 0, 2 V. Frekuensi pembawa tetap sama.
+
+00:01:04.059 --> 00:01:09.787
+B: Jadi, intinya: Bandingkan tinggi gelombang, bukan jumlah siklus.

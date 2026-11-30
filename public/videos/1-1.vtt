@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.495
+A: Halo! Kali ini kita belajar Pengantar sinyal dan modulasi. Membedakan informasi digital dan pembawa.
+
+00:00:08.495 --> 00:00:11.402
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:11.402 --> 00:00:27.610
+A: Bit adalah satuan informasi bernilai 0 atau 1. Sinyal baseband merepresentasikan data sebelum dipindahkan ke frekuensi pembawa. Pembawa sinusoidal memiliki amplitudo A, frekuensi f dan fase φ.
+
+00:00:27.610 --> 00:00:30.149
+B: Lalu bagaimana cara kerjanya?
+
+00:00:30.149 --> 00:00:45.647
+A: Modulator mengubah parameter pembawa sesuai simbol. Penerima melakukan demodulasi untuk memperkirakan simbol, lalu mengembalikan bit. Pemindahan spektrum membantu penggunaan kanal radio dan antena.
+
+00:00:45.647 --> 00:00:49.094
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:49.094 --> 00:00:59.914
+A: Pembawa 2 kHz memiliki periode 1/2000 s = 0,5 ms. Dalam 1 ms terdapat dua siklus.
+
+00:00:59.914 --> 00:01:07.902
+B: Jadi, intinya: Informasi tidak sama dengan pembawa; perubahan pembawa mengodekan informasi.

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.160
+A: Halo! Kali ini kita belajar Frequency Shift Keying (FSK). Mengidentifikasi simbol melalui frekuensi.
+
+00:00:09.160 --> 00:00:12.067
+B: Oke, bagaimana konsep dasarnya?
+
+00:00:12.067 --> 00:00:26.428
+A: BFSK menggunakan dua frekuensi berbeda untuk bit 0 dan 1. Amplitudo ideal tetap. Frekuensi yang lebih tinggi menghasilkan lebih banyak siklus pada interval waktu yang sama.
+
+00:00:26.428 --> 00:00:28.966
+B: Lalu bagaimana cara kerjanya?
+
+00:00:28.966 --> 00:00:46.408
+A: Penerima membandingkan energi pada kedua frekuensi atau menggunakan detektor frekuensi. Jarak frekuensi, durasi simbol dan bentuk pulsa memengaruhi bandwidth dan kemampuan deteksi. FSK dapat digunakan pada telemetri.
+
+00:00:46.408 --> 00:00:49.855
+B: Boleh kasih contoh supaya lebih kebayang?
+
+00:00:49.855 --> 00:01:01.983
+A: Jika f₀=1 kHz, f₁=2 kHz dan durasi simbol 2 ms, bit 0 memiliki 2 siklus dan bit 1 memiliki 4 siklus.
+
+00:01:01.983 --> 00:01:08.543
+B: Jadi, intinya: FSK mengubah kerapatan gelombang, bukan tinggi idealnya.
